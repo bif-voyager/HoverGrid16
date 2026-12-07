@@ -1,0 +1,7 @@
+build/
+.vs/
+out/
+dist/
+*.log
+*.zip
+*.user
